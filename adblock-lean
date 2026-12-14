@@ -2,7 +2,7 @@
 # shellcheck disable=SC3043,SC2018,SC3020,SC1090,SC3045,SC2155,SC2015,SC3057,SC3044,SC2016,SC3003,SC3060
 
 # adblock-lean - powerful and ultra efficient adblocking with dnsmasq on OpenWrt
-# Project homepage: https://github.com/lynxthecat/adblock-lean
+# Project homepage: https://github.com/heydman/adblock-lean
 ABL_VERSION=dev
 ABL_UPD_CHANNEL=release
 
@@ -71,9 +71,9 @@ UCL_ERR_FILE="${ABL_TMP_DIR}/uclient-fetch_err"
 
 ABL_CRON_CMD="/etc/init.d/adblock-lean start"
 
-: "${ABL_REPO_AUTHOR:=lynxthecat}"
+: "${ABL_REPO_AUTHOR:=heydman}"
 ABL_GH_URL_API="https://api.github.com/repos/${ABL_REPO_AUTHOR}/adblock-lean"
-ABL_MAIN_BRANCH=master
+ABL_MAIN_BRANCH=custom
 
 SHARED_BLOCKLIST_PATH=${ABL_RUN_DIR}/abl-blocklist
 

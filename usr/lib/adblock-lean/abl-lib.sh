@@ -426,7 +426,7 @@ mk_preset_arrays()
 		small_lists_cnt=1 small_cnt=250000 small_mem=128
 	medium_lists="hagezi:pro hagezi:tif.mini" \
 		medium_lists_cnt=2 medium_cnt=350000 medium_mem=256
-	large_lists="hagezi:pro hagezi:tif" \
+	large_lists="hagezi:pro hagezi:tif.medium" \
 		large_lists_cnt=2 large_cnt=1200000 large_mem=512
 	large_relaxed_lists="hagezi:pro hagezi:tif" \
 		large_relaxed_lists_cnt=2 large_relaxed_cnt=1200000 large_relaxed_mem=1024 large_relaxed_coeff=2
@@ -770,7 +770,7 @@ do_gen_config()
 			"The cron job will run with an added random number of minutes." \
 			"" "Create cron job with default schedule for automatic list updates? (y|n)" \
 			"'n' will set the 'cron_schedule' setting to 'disable'. You can later create a cron job with a custom schedule as described in:" \
-			"https://github.com/lynxthecat/adblock-lean/blob/master/README.md"
+			"https://github.com/heydman/adblock-lean/blob/custom/README.md"
 		pick_opt "y|n" || return 1
 		cron_schedule="${def_schedule}"
 	elif [ -n "${luci_upd_cron_job}" ] && [ -n "${luci_cron_schedule}" ]

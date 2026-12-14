@@ -16,9 +16,9 @@ ABL_CONFIG_DIR=/etc/adblock-lean
 ABL_CONFIG_FILE=${ABL_CONFIG_DIR}/config
 UCL_ERR_FILE="${ABL_TMP_DIR}/uclient-fetch_err"
 
-: "${ABL_REPO_AUTHOR:=lynxthecat}"
+: "${ABL_REPO_AUTHOR:=heydman}"
 ABL_GH_URL_API="https://api.github.com/repos/${ABL_REPO_AUTHOR}/adblock-lean"
-ABL_MAIN_BRANCH=master
+ABL_MAIN_BRANCH=custom
 ABL_FILES_REG_PATH=/etc/adblock-lean/abl-reg.md5
 
 # silence shellcheck warnings

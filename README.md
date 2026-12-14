@@ -2,7 +2,7 @@
 
 adblock-lean is a low maintenance (almost set and forget), powerful and ultra-efficient adblocking solution for OpenWrt that **does not mandate any external dependencies** or introduce unnecessary bloat. It is  **highly optimized for RAM & CPU efficiency** during blocklist download & processing, and does not remain running in memory after execution.  adblock-lean is designed to leverage the [major rewrite of the DNS server and domain handling code](https://thekelleys.org.uk/dnsmasq/CHANGELOG) associated with dnsmasq 2.86, which drastically improves dnsmasq performance and reduces memory footprint. This **facilitates the use of very large blocklists even for low spec, low performance devices.**
 
-If you like adblock-lean and can benefit from it, then please leave a ⭐ (top right) and become a [stargazer](https://github.com/lynxthecat/adblock-lean/stargazers)! And feel free to post any feedback on the official OpenWrt thread [here](https://forum.openwrt.org/t/adblock-lean-set-up-adblock-using-dnsmasq-blocklist/157076). Thank you for your support.
+If you like adblock-lean and can benefit from it, then please leave a ⭐ (top right) and become a [stargazer](https://github.com/heydman/adblock-lean/stargazers)! And feel free to post any feedback on the official OpenWrt thread [here](https://forum.openwrt.org/t/adblock-lean-set-up-adblock-using-dnsmasq-blocklist/157076). Thank you for your support.
 
 ## Table of contents
 - [Features](#features)
@@ -55,8 +55,8 @@ Connect to your OpenWrt router [via SSH](https://openwrt.org/docs/guide-quick-st
 
 To download and install adblock-lean, use the following commands:
 ```bash
-uclient-fetch https://raw.githubusercontent.com/lynxthecat/adblock-lean/master/abl-install.sh -O /tmp/abl-install.sh
-sh /tmp/abl-install.sh -v release
+uclient-fetch https://raw.githubusercontent.com/heydman/adblock-lean/custom/abl-install.sh -O /tmp/abl-install.sh
+sh /tmp/abl-install.sh -v latest
 ```
 
 adblock-lean includes automated interactive setup which makes it easy to get going. If you prefer manual setup, skip the following section.
@@ -436,4 +436,4 @@ or
 
 ## :stars: Stargazers <a name="stargazers"></a>
 
-[![Star History Chart](https://api.star-history.com/svg?repos=lynxthecat/adblock-lean&type=Date)](https://star-history.com/#lynxthecat/adblock-lean&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=heydman/adblock-lean&type=Date)](https://star-history.com/#heydman/adblock-lean&Date)
